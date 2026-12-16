@@ -1,0 +1,93 @@
+{
+    "total_registros": 600,
+    "registros_entrenamiento": 480,
+    "registros_prueba": 120,
+    "valores_faltantes_detectados": {
+        "temperatura_c": 12,
+        "humedad_aire_pct": 0,
+        "humedad_suelo_pct": 0,
+        "ph_suelo": 15,
+        "precipitacion_mm": 0
+    },
+    "exactitud_clasificador": 0.925,
+    "mae_regresor_mm": 0.3918,
+    "r2_regresor": 0.9827,
+    "clases": [
+        "Alerta Ambiental (pH/Temp)",
+        "Estrés Hídrico y Térmico",
+        "Requiere Riego",
+        "Saludable / Óptimo"
+    ],
+    "matriz_confusion": [
+        [
+            40,
+            0,
+            0,
+            5
+        ],
+        [
+            1,
+            7,
+            1,
+            0
+        ],
+        [
+            1,
+            0,
+            14,
+            0
+        ],
+        [
+            0,
+            0,
+            1,
+            50
+        ]
+    ],
+    "reporte_clasificacion": {
+        "Alerta Ambiental (pH/Temp)": {
+            "precision": 0.9523809523809523,
+            "recall": 0.8888888888888888,
+            "f1-score": 0.9195402298850575,
+            "support": 45.0
+        },
+        "Estrés Hídrico y Térmico": {
+            "precision": 1.0,
+            "recall": 0.7777777777777778,
+            "f1-score": 0.875,
+            "support": 9.0
+        },
+        "Requiere Riego": {
+            "precision": 0.875,
+            "recall": 0.9333333333333333,
+            "f1-score": 0.9032258064516129,
+            "support": 15.0
+        },
+        "Saludable / Óptimo": {
+            "precision": 0.9090909090909091,
+            "recall": 0.9803921568627451,
+            "f1-score": 0.9433962264150944,
+            "support": 51.0
+        },
+        "accuracy": 0.925,
+        "macro avg": {
+            "precision": 0.9341179653679654,
+            "recall": 0.8950980392156862,
+            "f1-score": 0.9102905656879412,
+            "support": 120.0
+        },
+        "weighted avg": {
+            "precision": 0.9278814935064935,
+            "recall": 0.925,
+            "f1-score": 0.9242992082397632,
+            "support": 120.0
+        }
+    },
+    "importancia_variables": {
+        "temperatura_c": 0.2834,
+        "humedad_aire_pct": 0.0485,
+        "humedad_suelo_pct": 0.2369,
+        "ph_suelo": 0.3046,
+        "precipitacion_mm": 0.1266
+    }
+}

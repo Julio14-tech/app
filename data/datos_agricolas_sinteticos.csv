@@ -1,0 +1,601 @@
+id_registro,temperatura_c,humedad_aire_pct,humedad_suelo_pct,ph_suelo,precipitacion_mm,riego_sugerido_mm,estado_cultivo
+1,24.6,41.0,54.5,7.87,0.6,0.0,Alerta Ambiental (pH/Temp)
+2,37.9,48.1,13.4,7.21,0.0,30.6,Estrés Hídrico y Térmico
+3,32.8,41.5,13.2,6.06,1.1,27.2,Estrés Hídrico y Térmico
+4,29.8,35.8,30.1,5.89,0.4,2.8,Saludable / Óptimo
+5,19.6,37.8,39.4,6.05,4.2,0.0,Saludable / Óptimo
+6,19.6,60.0,55.1,7.32,3.2,0.0,Saludable / Óptimo
+7,17.3,43.4,50.3,6.98,0.8,0.0,Saludable / Óptimo
+8,35.9,53.7,37.0,5.56,0.0,0.4,Alerta Ambiental (pH/Temp)
+9,29.8,62.7,27.3,,20.6,0.0,Saludable / Óptimo
+10,32.3,74.9,67.8,5.3,1.5,0.0,Alerta Ambiental (pH/Temp)
+11,16.5,32.6,35.9,6.98,4.3,0.7,Saludable / Óptimo
+12,38.3,82.0,37.3,7.29,0.0,0.3,Alerta Ambiental (pH/Temp)
+13,35.1,70.8,21.2,5.8,1.8,22.8,Estrés Hídrico y Térmico
+14,20.9,35.3,56.5,5.06,0.0,0.0,Alerta Ambiental (pH/Temp)
+15,20.2,86.8,50.8,5.25,2.0,0.0,Alerta Ambiental (pH/Temp)
+16,20.2,89.9,24.4,7.9,15.1,5.4,Alerta Ambiental (pH/Temp)
+17,23.0,34.0,16.6,5.89,0.9,16.5,Requiere Riego
+18,28.1,48.0,50.1,7.31,0.0,0.0,Saludable / Óptimo
+19,25.9,82.4,48.7,6.87,0.0,0.0,Saludable / Óptimo
+20,22.7,78.6,27.3,6.15,1.0,9.6,Requiere Riego
+21,30.1,42.0,65.2,5.62,0.0,0.0,Saludable / Óptimo
+22,19.2,43.6,20.5,5.36,0.0,14.0,Requiere Riego
+23,22.7,54.1,36.2,6.85,5.6,0.0,Saludable / Óptimo
+24,24.4,61.5,64.8,,1.6,0.0,Saludable / Óptimo
+25,26.5,70.2,35.5,6.93,0.2,0.9,Saludable / Óptimo
+26,34.1,54.0,47.8,6.59,10.0,0.0,Saludable / Óptimo
+27,20.6,60.1,34.3,5.13,0.0,1.5,Alerta Ambiental (pH/Temp)
+28,27.8,78.6,27.4,7.91,14.1,4.2,Alerta Ambiental (pH/Temp)
+29,29.6,32.4,67.1,7.4,0.4,0.0,Saludable / Óptimo
+30,17.1,46.4,34.9,5.88,9.5,0.0,Saludable / Óptimo
+31,30.0,76.4,62.1,7.94,3.1,0.0,Alerta Ambiental (pH/Temp)
+32,19.9,88.2,24.9,6.81,7.3,0.0,Saludable / Óptimo
+33,17.5,63.3,23.9,6.75,19.2,0.0,Saludable / Óptimo
+34,,64.6,13.7,7.24,0.2,30.3,Estrés Hídrico y Térmico
+35,38.2,37.0,48.5,7.44,14.7,0.0,Alerta Ambiental (pH/Temp)
+36,34.6,59.1,32.6,6.97,1.0,2.2,Alerta Ambiental (pH/Temp)
+37,23.0,64.6,60.4,5.38,0.9,0.0,Alerta Ambiental (pH/Temp)
+38,18.2,45.8,38.5,6.01,0.6,0.0,Saludable / Óptimo
+39,31.7,47.5,66.2,7.78,2.4,0.0,Alerta Ambiental (pH/Temp)
+40,26.1,54.5,22.4,5.67,0.0,12.7,Requiere Riego
+41,18.8,31.3,60.6,6.12,2.5,0.0,Saludable / Óptimo
+42,27.4,50.9,55.5,6.3,2.4,0.0,Saludable / Óptimo
+43,16.8,43.7,55.2,6.32,5.7,0.0,Saludable / Óptimo
+44,36.9,51.3,59.3,6.84,7.5,0.0,Alerta Ambiental (pH/Temp)
+45,22.0,37.8,54.6,7.83,1.4,0.0,Alerta Ambiental (pH/Temp)
+46,31.2,87.9,47.1,5.72,0.3,0.0,Saludable / Óptimo
+47,23.2,68.6,19.3,5.36,0.0,14.8,Requiere Riego
+48,28.0,74.1,13.8,5.59,0.0,18.3,Requiere Riego
+49,28.6,81.3,63.6,7.66,0.0,0.0,Estrés Hídrico y Térmico
+50,20.3,62.4,46.5,6.94,0.6,0.0,Saludable / Óptimo
+51,,35.6,56.6,5.86,0.1,0.0,Alerta Ambiental (pH/Temp)
+52,33.8,64.9,39.0,7.45,15.5,0.0,Saludable / Óptimo
+53,37.6,68.1,18.6,7.58,2.6,26.5,Estrés Hídrico y Térmico
+54,36.6,78.5,19.0,7.54,0.6,25.5,Estrés Hídrico y Térmico
+55,29.8,58.1,50.4,7.76,2.8,0.0,Alerta Ambiental (pH/Temp)
+56,37.2,38.3,36.1,5.76,0.0,0.8,Alerta Ambiental (pH/Temp)
+57,18.0,48.4,23.2,7.27,1.4,12.2,Requiere Riego
+58,20.5,53.6,39.5,6.38,3.4,0.0,Saludable / Óptimo
+59,17.0,72.0,15.6,7.53,1.9,17.2,Requiere Riego
+60,23.5,67.1,44.6,7.19,1.1,0.0,Saludable / Óptimo
+61,24.9,53.1,27.1,7.33,24.0,0.0,Saludable / Óptimo
+62,22.2,94.1,56.7,,9.1,0.0,Saludable / Óptimo
+63,35.1,69.4,29.4,5.53,3.4,3.4,Alerta Ambiental (pH/Temp)
+64,24.2,45.4,37.5,6.64,2.7,0.0,Saludable / Óptimo
+65,22.5,36.6,12.7,7.95,3.3,19.0,Requiere Riego
+66,28.5,39.9,16.1,7.81,0.0,16.8,Requiere Riego
+67,19.2,46.0,34.0,5.13,1.0,1.6,Alerta Ambiental (pH/Temp)
+68,34.5,40.4,38.9,5.49,0.0,0.0,Alerta Ambiental (pH/Temp)
+69,17.7,42.1,45.6,5.4,1.7,0.0,Alerta Ambiental (pH/Temp)
+70,38.7,48.5,28.3,7.18,2.4,3.9,Alerta Ambiental (pH/Temp)
+71,33.8,41.3,50.9,7.45,0.0,0.0,Saludable / Óptimo
+72,20.6,88.3,60.2,5.64,15.1,0.0,Saludable / Óptimo
+73,16.1,35.2,55.7,6.52,10.5,0.0,Saludable / Óptimo
+74,34.8,64.1,14.2,7.52,4.9,9.5,Alerta Ambiental (pH/Temp)
+75,32.3,56.7,38.9,7.2,2.3,0.0,Saludable / Óptimo
+76,32.8,93.9,17.9,6.63,8.7,0.0,Saludable / Óptimo
+77,33.7,37.3,25.6,6.77,0.0,18.5,Estrés Hídrico y Térmico
+78,17.7,55.9,67.3,6.53,6.3,0.0,Saludable / Óptimo
+79,24.2,93.0,20.0,5.89,0.0,14.3,Requiere Riego
+80,18.7,86.3,39.9,,6.4,0.0,Saludable / Óptimo
+81,35.9,83.1,46.6,7.07,0.1,0.0,Alerta Ambiental (pH/Temp)
+82,30.3,46.8,51.3,7.62,9.0,0.0,Alerta Ambiental (pH/Temp)
+83,23.6,41.1,43.3,6.91,12.9,0.0,Saludable / Óptimo
+84,17.5,73.5,12.5,7.28,0.0,19.2,Requiere Riego
+85,23.2,90.4,30.3,5.48,1.6,3.1,Alerta Ambiental (pH/Temp)
+86,23.5,66.2,41.0,6.38,18.3,0.0,Saludable / Óptimo
+87,32.8,67.2,16.9,5.03,1.8,24.4,Estrés Hídrico y Térmico
+88,30.7,48.2,31.6,5.74,8.5,0.0,Saludable / Óptimo
+89,36.4,80.0,13.9,7.18,2.9,29.2,Estrés Hídrico y Térmico
+90,26.9,42.2,16.4,7.98,0.9,16.6,Requiere Riego
+91,18.8,51.0,34.2,5.3,0.2,1.5,Alerta Ambiental (pH/Temp)
+92,32.4,57.7,19.4,6.2,0.0,22.3,Estrés Hídrico y Térmico
+93,33.5,63.0,43.8,7.4,5.7,0.0,Saludable / Óptimo
+94,28.9,45.8,50.6,5.61,0.9,0.0,Saludable / Óptimo
+95,33.7,37.5,56.8,6.67,2.1,0.0,Requiere Riego
+96,27.4,69.7,23.2,7.2,1.9,12.2,Requiere Riego
+97,28.0,48.8,21.4,6.85,2.8,13.4,Saludable / Óptimo
+98,25.8,67.8,17.9,5.56,8.5,0.0,Estrés Hídrico y Térmico
+99,16.6,40.0,47.6,6.07,18.2,0.0,Requiere Riego
+100,18.5,61.3,51.6,7.35,1.1,0.0,Saludable / Óptimo
+101,16.7,64.6,13.8,6.66,7.3,0.0,Saludable / Óptimo
+102,30.6,33.4,64.4,5.02,5.7,0.0,Alerta Ambiental (pH/Temp)
+103,23.2,51.9,14.9,7.28,2.8,17.6,Requiere Riego
+104,27.7,38.7,42.3,5.11,14.1,0.0,Alerta Ambiental (pH/Temp)
+105,,34.1,51.7,7.24,0.0,0.0,Alerta Ambiental (pH/Temp)
+106,21.7,94.3,60.8,5.61,0.0,0.0,Saludable / Óptimo
+107,25.4,51.0,52.0,7.87,8.1,0.0,Requiere Riego
+108,33.4,82.6,56.9,6.1,1.4,0.0,Saludable / Óptimo
+109,21.3,46.6,31.0,5.98,7.9,0.0,Saludable / Óptimo
+110,17.8,74.3,57.6,5.45,9.7,0.0,Alerta Ambiental (pH/Temp)
+111,22.7,79.4,16.5,5.92,0.0,16.6,Requiere Riego
+112,19.7,68.7,62.1,7.63,9.2,0.0,Alerta Ambiental (pH/Temp)
+113,37.4,60.7,42.7,7.99,1.5,0.0,Alerta Ambiental (pH/Temp)
+114,34.6,56.8,57.8,6.1,2.1,0.0,Alerta Ambiental (pH/Temp)
+115,30.6,52.7,37.3,6.35,3.4,0.0,Saludable / Óptimo
+116,36.0,90.4,48.0,7.17,11.5,0.0,Alerta Ambiental (pH/Temp)
+117,34.5,84.0,41.5,,0.0,0.0,Alerta Ambiental (pH/Temp)
+118,20.3,92.7,53.0,6.78,1.7,0.0,Saludable / Óptimo
+119,36.5,38.1,16.6,6.17,4.3,8.6,Alerta Ambiental (pH/Temp)
+120,28.4,77.5,15.4,6.24,4.9,7.9,Saludable / Óptimo
+121,34.6,91.0,25.8,7.09,4.4,4.9,Alerta Ambiental (pH/Temp)
+122,36.6,41.8,20.9,5.01,0.0,24.1,Estrés Hídrico y Térmico
+123,23.3,34.3,60.8,,0.3,0.0,Saludable / Óptimo
+124,18.5,78.2,24.3,6.07,0.7,11.5,Requiere Riego
+125,21.2,67.3,66.6,7.38,6.7,0.0,Saludable / Óptimo
+126,25.8,84.7,30.9,5.28,0.1,2.8,Alerta Ambiental (pH/Temp)
+127,34.8,39.1,22.2,6.76,0.0,21.9,Estrés Hídrico y Térmico
+128,35.8,81.7,56.2,6.44,14.3,0.0,Alerta Ambiental (pH/Temp)
+129,16.2,43.1,48.9,6.93,0.0,0.0,Saludable / Óptimo
+130,27.7,40.6,39.9,5.19,29.1,0.0,Alerta Ambiental (pH/Temp)
+131,25.6,40.7,43.1,6.74,4.1,0.0,Saludable / Óptimo
+132,21.1,82.9,52.3,6.68,7.3,0.0,Saludable / Óptimo
+133,18.8,73.2,24.8,6.68,0.2,11.2,Requiere Riego
+134,23.8,64.0,67.8,6.81,0.0,0.0,Saludable / Óptimo
+135,37.7,53.3,66.6,7.03,5.2,0.0,Alerta Ambiental (pH/Temp)
+136,23.4,87.0,48.4,7.41,7.5,0.0,Saludable / Óptimo
+137,27.9,55.5,23.2,5.81,5.2,0.0,Saludable / Óptimo
+138,32.2,83.1,50.1,7.48,0.0,0.0,Saludable / Óptimo
+139,24.4,58.5,16.0,6.49,5.5,0.0,Saludable / Óptimo
+140,38.4,54.5,13.7,5.23,5.8,9.7,Alerta Ambiental (pH/Temp)
+141,38.1,60.1,26.4,5.18,3.9,21.0,Estrés Hídrico y Térmico
+142,21.8,49.6,37.9,6.0,5.8,0.0,Saludable / Óptimo
+143,27.4,78.6,60.6,7.35,7.9,0.0,Saludable / Óptimo
+144,22.9,62.7,52.7,7.12,3.3,0.0,Saludable / Óptimo
+145,22.6,45.1,53.6,7.37,0.0,0.0,Saludable / Óptimo
+146,16.8,88.5,35.8,6.55,1.8,0.8,Saludable / Óptimo
+147,30.0,55.0,31.4,6.32,0.0,2.3,Saludable / Óptimo
+148,27.6,65.3,32.8,5.44,1.1,2.1,Alerta Ambiental (pH/Temp)
+149,17.2,88.9,67.3,5.98,1.1,0.0,Saludable / Óptimo
+150,22.4,70.6,14.2,6.3,0.0,18.1,Requiere Riego
+151,36.9,37.6,60.6,5.27,0.6,0.0,Alerta Ambiental (pH/Temp)
+152,21.5,91.1,44.4,5.66,0.0,0.0,Saludable / Óptimo
+153,19.3,70.8,36.6,6.79,6.8,0.0,Saludable / Óptimo
+154,27.3,51.8,52.6,7.21,13.3,0.0,Saludable / Óptimo
+155,38.7,39.1,39.3,8.0,0.0,0.0,Alerta Ambiental (pH/Temp)
+156,21.6,81.6,60.9,7.8,14.0,0.0,Alerta Ambiental (pH/Temp)
+157,31.5,70.3,62.4,6.93,2.2,0.0,Saludable / Óptimo
+158,33.5,64.7,35.6,,0.3,0.8,Saludable / Óptimo
+159,21.5,88.1,27.5,6.91,0.0,9.4,Requiere Riego
+160,32.7,81.3,45.2,7.36,2.0,0.0,Saludable / Óptimo
+161,24.5,39.9,63.1,5.36,6.4,0.0,Alerta Ambiental (pH/Temp)
+162,30.5,50.3,23.8,6.23,4.6,5.0,Saludable / Óptimo
+163,30.6,46.2,46.9,7.52,0.0,0.0,Alerta Ambiental (pH/Temp)
+164,28.3,78.4,47.4,6.15,0.0,0.0,Saludable / Óptimo
+165,18.1,32.2,53.1,6.72,1.1,0.0,Saludable / Óptimo
+166,35.2,67.0,19.4,6.76,0.2,24.2,Alerta Ambiental (pH/Temp)
+167,23.4,79.6,52.1,5.55,0.0,0.0,Saludable / Óptimo
+168,20.3,87.0,62.9,6.09,0.1,0.0,Saludable / Óptimo
+169,16.9,52.2,22.1,6.0,6.6,0.0,Saludable / Óptimo
+170,29.6,83.4,25.3,5.08,11.7,5.1,Alerta Ambiental (pH/Temp)
+171,31.6,37.2,66.4,5.07,1.1,0.0,Alerta Ambiental (pH/Temp)
+172,16.4,85.0,22.1,7.5,10.3,0.0,Saludable / Óptimo
+173,27.8,38.3,59.8,5.82,0.4,0.0,Saludable / Óptimo
+174,21.2,55.8,39.6,6.55,1.7,0.0,Saludable / Óptimo
+175,30.8,81.8,25.8,5.9,0.0,10.5,Requiere Riego
+176,20.0,39.7,60.8,7.82,3.6,0.0,Alerta Ambiental (pH/Temp)
+177,31.9,44.9,36.9,5.78,17.8,0.0,Saludable / Óptimo
+178,24.9,76.9,40.8,6.29,3.1,0.0,Saludable / Óptimo
+179,37.5,76.8,32.1,7.62,0.7,2.4,Alerta Ambiental (pH/Temp)
+180,19.2,71.7,45.2,7.53,3.7,0.0,Alerta Ambiental (pH/Temp)
+181,23.8,75.1,21.2,5.56,0.0,13.5,Requiere Riego
+182,18.6,65.3,33.9,7.41,9.5,0.0,Saludable / Óptimo
+183,,46.4,66.3,6.37,2.0,0.0,Alerta Ambiental (pH/Temp)
+184,36.2,52.5,26.5,6.45,1.5,19.6,Estrés Hídrico y Térmico
+185,21.9,41.8,48.8,5.4,2.9,0.0,Alerta Ambiental (pH/Temp)
+186,31.2,89.0,30.2,5.24,3.4,3.1,Alerta Ambiental (pH/Temp)
+187,34.8,67.9,55.3,7.18,0.0,0.0,Alerta Ambiental (pH/Temp)
+188,28.8,56.1,19.3,6.49,4.2,6.5,Saludable / Óptimo
+189,28.2,60.0,66.3,6.31,0.0,0.0,Saludable / Óptimo
+190,21.6,91.6,37.4,7.19,4.8,0.0,Requiere Riego
+191,18.1,40.0,25.2,7.3,7.1,0.0,Saludable / Óptimo
+192,36.6,68.1,16.1,5.48,6.6,8.8,Alerta Ambiental (pH/Temp)
+193,36.7,62.9,21.5,6.83,2.5,23.7,Estrés Hídrico y Térmico
+194,,69.7,41.1,5.41,2.2,0.0,Alerta Ambiental (pH/Temp)
+195,23.8,31.2,30.9,7.25,0.0,2.5,Saludable / Óptimo
+196,24.0,86.7,58.4,6.97,6.0,0.0,Saludable / Óptimo
+197,32.7,90.6,36.1,,0.1,0.8,Alerta Ambiental (pH/Temp)
+198,36.6,66.7,25.9,5.21,1.9,20.3,Estrés Hídrico y Térmico
+199,36.4,75.3,46.6,5.17,0.2,0.0,Alerta Ambiental (pH/Temp)
+200,33.9,90.0,51.6,5.85,0.0,0.0,Saludable / Óptimo
+201,30.8,76.0,21.4,5.79,3.5,13.4,Requiere Riego
+202,17.9,39.9,21.4,5.74,0.0,13.4,Requiere Riego
+203,19.7,67.5,14.1,7.72,5.4,9.6,Alerta Ambiental (pH/Temp)
+204,36.7,69.4,53.2,5.75,0.4,0.0,Alerta Ambiental (pH/Temp)
+205,29.9,57.6,49.2,5.82,0.0,0.0,Saludable / Óptimo
+206,16.2,77.9,38.6,7.28,2.1,0.0,Saludable / Óptimo
+207,18.3,90.7,59.3,6.35,0.0,0.0,Saludable / Óptimo
+208,31.3,90.2,57.1,7.33,0.1,0.0,Saludable / Óptimo
+209,16.1,59.3,44.8,,4.6,0.0,Requiere Riego
+210,19.7,37.4,60.6,6.46,0.0,0.0,Saludable / Óptimo
+211,28.6,94.0,23.5,5.1,7.6,5.8,Alerta Ambiental (pH/Temp)
+212,31.9,84.5,18.3,5.19,0.0,22.8,Estrés Hídrico y Térmico
+213,31.0,38.1,27.1,7.72,0.0,9.7,Requiere Riego
+214,21.2,89.9,15.2,5.42,5.3,9.1,Alerta Ambiental (pH/Temp)
+215,32.4,86.5,41.7,6.6,0.4,0.0,Saludable / Óptimo
+216,21.5,63.7,64.4,6.23,0.0,0.0,Saludable / Óptimo
+217,23.5,68.4,14.2,6.04,0.7,18.1,Requiere Riego
+218,33.2,55.9,18.8,7.7,0.1,23.3,Estrés Hídrico y Térmico
+219,30.9,33.6,37.3,5.07,7.7,0.3,Alerta Ambiental (pH/Temp)
+220,35.5,51.8,64.3,6.99,0.4,0.0,Alerta Ambiental (pH/Temp)
+221,31.1,82.2,29.7,7.89,6.3,3.3,Alerta Ambiental (pH/Temp)
+222,29.1,30.3,40.4,6.68,9.6,0.0,Saludable / Óptimo
+223,18.2,51.7,14.3,7.81,1.3,18.0,Requiere Riego
+224,24.5,55.9,20.3,5.16,10.5,7.1,Alerta Ambiental (pH/Temp)
+225,22.1,64.9,67.3,6.26,0.9,0.0,Saludable / Óptimo
+226,21.6,89.8,66.0,5.78,15.1,0.0,Saludable / Óptimo
+227,38.4,52.5,12.3,7.19,0.0,31.8,Estrés Hídrico y Térmico
+228,25.0,52.6,65.3,,4.3,0.0,Alerta Ambiental (pH/Temp)
+229,36.5,77.9,47.8,5.77,1.9,0.0,Alerta Ambiental (pH/Temp)
+230,30.5,59.4,60.6,6.96,1.0,0.0,Alerta Ambiental (pH/Temp)
+231,34.3,44.6,37.5,5.59,3.5,0.0,Saludable / Óptimo
+232,27.6,59.4,40.9,6.7,4.6,0.0,Saludable / Óptimo
+233,29.3,39.2,39.4,6.39,0.0,0.0,Saludable / Óptimo
+234,27.3,41.5,49.3,7.92,0.0,0.0,Alerta Ambiental (pH/Temp)
+235,20.5,62.4,19.8,6.83,4.7,6.4,Saludable / Óptimo
+236,32.6,57.2,13.7,6.05,4.0,8.5,Saludable / Óptimo
+237,22.5,89.5,29.2,5.34,15.4,3.5,Alerta Ambiental (pH/Temp)
+238,16.6,53.6,51.5,5.45,5.7,0.0,Alerta Ambiental (pH/Temp)
+239,30.8,67.7,23.3,5.68,13.6,0.0,Saludable / Óptimo
+240,20.1,71.1,49.7,5.75,4.6,0.0,Saludable / Óptimo
+241,37.6,30.9,66.3,7.55,0.3,0.0,Alerta Ambiental (pH/Temp)
+242,37.9,73.1,17.3,6.68,0.0,27.7,Estrés Hídrico y Térmico
+243,37.0,41.6,49.7,6.57,6.1,0.0,Alerta Ambiental (pH/Temp)
+244,24.5,92.5,36.9,5.34,3.7,0.4,Saludable / Óptimo
+245,16.4,39.7,60.6,7.58,0.0,0.0,Alerta Ambiental (pH/Temp)
+246,37.4,57.0,21.9,7.17,0.7,23.9,Estrés Hídrico y Térmico
+247,25.8,35.5,50.8,5.2,14.2,0.0,Alerta Ambiental (pH/Temp)
+248,38.2,94.8,58.9,7.12,2.0,0.0,Alerta Ambiental (pH/Temp)
+249,38.2,62.6,64.9,6.63,1.3,0.0,Alerta Ambiental (pH/Temp)
+250,35.6,68.7,50.3,5.25,1.6,0.0,Alerta Ambiental (pH/Temp)
+251,22.8,34.4,39.8,6.37,0.0,0.0,Saludable / Óptimo
+252,24.9,78.7,46.6,6.45,0.8,0.0,Saludable / Óptimo
+253,35.6,43.6,60.7,5.5,0.8,0.0,Alerta Ambiental (pH/Temp)
+254,23.3,88.4,44.0,7.84,0.0,0.0,Alerta Ambiental (pH/Temp)
+255,19.9,43.3,13.7,7.55,5.8,9.7,Alerta Ambiental (pH/Temp)
+256,28.8,42.4,64.1,7.01,1.2,0.0,Saludable / Óptimo
+257,37.5,32.4,50.6,6.39,7.1,0.0,Alerta Ambiental (pH/Temp)
+258,32.0,60.7,49.9,6.24,8.0,0.0,Saludable / Óptimo
+259,29.1,66.7,24.1,6.95,0.0,11.6,Requiere Riego
+260,18.2,34.3,48.9,6.64,3.9,0.0,Saludable / Óptimo
+261,30.1,80.4,34.1,5.19,1.7,1.6,Alerta Ambiental (pH/Temp)
+262,38.8,59.5,48.5,6.54,9.1,0.0,Estrés Hídrico y Térmico
+263,19.2,64.1,18.0,7.42,0.0,15.6,Requiere Riego
+264,27.9,58.6,48.8,6.38,4.2,0.0,Saludable / Óptimo
+265,36.2,56.0,68.0,5.16,3.2,0.0,Alerta Ambiental (pH/Temp)
+266,33.0,66.4,14.7,7.36,0.2,26.2,Estrés Hídrico y Térmico
+267,32.0,40.1,66.7,5.6,0.0,0.0,Saludable / Óptimo
+268,32.2,41.8,34.8,5.78,3.8,1.1,Saludable / Óptimo
+269,24.3,86.0,60.8,5.49,5.2,0.0,Alerta Ambiental (pH/Temp)
+270,22.8,91.5,55.8,5.99,0.4,0.0,Saludable / Óptimo
+271,34.6,54.3,43.8,7.27,3.7,0.0,Alerta Ambiental (pH/Temp)
+272,,47.6,53.4,6.56,1.0,0.0,Alerta Ambiental (pH/Temp)
+273,35.9,71.9,61.2,5.61,4.7,0.0,Alerta Ambiental (pH/Temp)
+274,37.0,56.6,34.6,7.63,0.0,1.4,Alerta Ambiental (pH/Temp)
+275,27.8,31.7,30.3,7.64,9.5,3.1,Alerta Ambiental (pH/Temp)
+276,27.5,40.1,49.4,7.61,0.2,0.0,Alerta Ambiental (pH/Temp)
+277,34.4,76.5,57.2,5.72,0.8,0.0,Saludable / Óptimo
+278,30.9,72.8,54.7,6.35,0.0,0.0,Saludable / Óptimo
+279,32.1,31.8,56.7,7.95,0.0,0.0,Alerta Ambiental (pH/Temp)
+280,34.3,44.4,36.4,7.32,2.1,0.0,Saludable / Óptimo
+281,36.5,45.0,57.8,5.08,0.1,0.0,Alerta Ambiental (pH/Temp)
+282,23.8,73.7,18.7,5.2,7.5,7.7,Alerta Ambiental (pH/Temp)
+283,24.6,31.3,42.5,6.39,0.0,0.0,Saludable / Óptimo
+284,18.2,36.8,12.3,7.73,0.9,19.3,Estrés Hídrico y Térmico
+285,29.3,82.0,30.2,6.62,0.6,2.7,Saludable / Óptimo
+286,16.8,41.6,32.5,6.49,0.0,1.9,Saludable / Óptimo
+287,26.7,72.4,34.2,5.32,0.0,1.5,Estrés Hídrico y Térmico
+288,28.5,45.5,50.9,6.97,1.2,0.0,Saludable / Óptimo
+289,22.6,36.5,33.8,7.47,1.9,1.5,Saludable / Óptimo
+290,29.6,45.8,37.1,6.14,1.1,0.0,Saludable / Óptimo
+291,16.7,76.9,25.3,7.33,2.3,10.9,Requiere Riego
+292,16.9,85.6,32.9,7.89,3.0,2.0,Alerta Ambiental (pH/Temp)
+293,34.9,84.0,24.7,5.61,0.0,20.1,Estrés Hídrico y Térmico
+294,24.3,55.8,16.1,6.57,1.6,16.8,Requiere Riego
+295,18.9,73.4,45.8,5.86,15.1,0.0,Saludable / Óptimo
+296,28.0,43.3,49.4,7.38,2.2,0.0,Saludable / Óptimo
+297,33.7,49.1,46.7,6.73,4.2,0.0,Saludable / Óptimo
+298,21.0,88.3,38.0,6.9,0.4,0.0,Saludable / Óptimo
+299,30.3,30.8,33.3,7.39,5.9,0.0,Saludable / Óptimo
+300,18.0,35.6,60.3,,5.9,0.0,Saludable / Óptimo
+301,17.2,43.5,41.1,7.75,2.2,0.0,Alerta Ambiental (pH/Temp)
+302,28.2,31.7,38.8,6.6,17.2,0.0,Saludable / Óptimo
+303,28.4,41.8,13.4,5.47,0.0,18.6,Requiere Riego
+304,30.7,67.9,31.1,7.09,0.0,2.4,Saludable / Óptimo
+305,32.7,57.4,33.3,7.38,5.9,0.0,Saludable / Óptimo
+306,38.4,88.0,34.3,5.95,6.7,1.5,Alerta Ambiental (pH/Temp)
+307,27.9,83.1,44.5,7.57,0.0,0.0,Alerta Ambiental (pH/Temp)
+308,23.4,52.2,41.9,7.72,0.0,0.0,Alerta Ambiental (pH/Temp)
+309,34.3,46.9,46.0,5.83,0.0,0.0,Saludable / Óptimo
+310,22.2,54.7,54.8,7.95,0.2,0.0,Alerta Ambiental (pH/Temp)
+311,26.1,68.4,57.5,5.42,5.9,0.0,Alerta Ambiental (pH/Temp)
+312,17.8,47.4,52.2,,2.1,0.0,Saludable / Óptimo
+313,16.6,70.6,65.5,5.55,0.6,0.0,Saludable / Óptimo
+314,38.1,56.6,13.0,7.68,0.8,31.1,Estrés Hídrico y Térmico
+315,35.2,65.9,23.0,6.96,0.0,21.5,Estrés Hídrico y Térmico
+316,32.0,58.3,12.4,5.46,0.3,27.3,Estrés Hídrico y Térmico
+317,25.4,49.1,48.3,6.32,3.7,0.0,Saludable / Óptimo
+318,20.0,91.6,62.3,6.85,16.8,0.0,Saludable / Óptimo
+319,19.6,79.6,25.6,5.25,7.9,5.0,Alerta Ambiental (pH/Temp)
+320,21.8,39.1,63.9,7.65,0.0,0.0,Alerta Ambiental (pH/Temp)
+321,28.6,86.5,15.4,7.41,9.9,0.0,Saludable / Óptimo
+322,32.4,61.7,64.3,6.52,6.1,0.0,Saludable / Óptimo
+323,31.2,88.1,31.7,7.9,6.1,2.5,Alerta Ambiental (pH/Temp)
+324,22.4,82.0,17.7,6.25,1.6,15.8,Requiere Riego
+325,38.0,57.6,39.2,7.95,1.0,0.0,Alerta Ambiental (pH/Temp)
+326,33.0,31.5,26.4,7.0,0.3,17.5,Estrés Hídrico y Térmico
+327,28.8,47.5,28.0,6.9,0.0,3.5,Saludable / Óptimo
+328,30.1,65.2,29.2,5.5,0.0,3.1,Saludable / Óptimo
+329,25.7,71.2,57.0,7.65,0.0,0.0,Alerta Ambiental (pH/Temp)
+330,21.7,46.8,42.2,6.28,1.8,0.0,Saludable / Óptimo
+331,24.2,39.1,29.4,5.49,5.4,3.4,Alerta Ambiental (pH/Temp)
+332,33.4,84.3,46.2,5.04,1.7,0.0,Alerta Ambiental (pH/Temp)
+333,16.3,94.0,52.1,6.68,0.0,0.0,Saludable / Óptimo
+334,,64.2,27.3,6.58,14.3,0.0,Saludable / Óptimo
+335,17.1,41.2,35.2,7.16,12.8,0.0,Saludable / Óptimo
+336,16.9,47.7,18.8,7.67,6.2,7.7,Alerta Ambiental (pH/Temp)
+337,35.7,31.2,22.1,5.24,22.2,6.4,Alerta Ambiental (pH/Temp)
+338,32.2,89.4,50.1,7.19,2.4,0.0,Saludable / Óptimo
+339,26.9,37.7,22.2,5.56,15.0,0.0,Saludable / Óptimo
+340,18.3,67.5,41.4,7.57,0.0,0.0,Alerta Ambiental (pH/Temp)
+341,27.3,47.8,51.7,7.46,0.8,0.0,Saludable / Óptimo
+342,26.9,66.0,18.0,6.62,0.0,15.6,Requiere Riego
+343,20.0,72.3,43.8,7.13,0.0,0.0,Saludable / Óptimo
+344,26.0,83.9,26.4,5.94,0.0,10.1,Requiere Riego
+345,25.2,43.4,65.9,6.41,3.4,0.0,Saludable / Óptimo
+346,30.2,30.7,39.1,7.46,6.1,0.0,Saludable / Óptimo
+347,30.6,38.9,57.1,6.38,2.8,0.0,Saludable / Óptimo
+348,17.0,88.5,42.8,6.07,0.0,0.0,Saludable / Óptimo
+349,24.6,86.8,14.4,6.48,6.8,0.0,Saludable / Óptimo
+350,30.4,68.8,47.5,7.48,3.6,0.0,Saludable / Óptimo
+351,27.6,69.0,65.3,6.01,1.0,0.0,Saludable / Óptimo
+352,35.7,73.2,45.7,5.52,4.1,0.0,Alerta Ambiental (pH/Temp)
+353,31.1,41.4,57.9,7.14,0.0,0.0,Saludable / Óptimo
+354,19.7,89.4,61.5,7.48,0.6,0.0,Saludable / Óptimo
+355,,57.2,24.8,5.3,11.0,5.3,Alerta Ambiental (pH/Temp)
+356,30.8,54.9,23.9,5.72,0.2,11.8,Requiere Riego
+357,16.6,63.7,46.2,5.43,1.7,0.0,Alerta Ambiental (pH/Temp)
+358,29.5,33.1,35.0,6.04,9.5,0.0,Saludable / Óptimo
+359,37.6,40.8,59.0,6.35,4.7,0.0,Alerta Ambiental (pH/Temp)
+360,29.2,78.0,62.4,7.25,0.0,0.0,Saludable / Óptimo
+361,24.9,35.4,31.8,6.95,0.0,2.2,Saludable / Óptimo
+362,30.8,69.2,25.3,6.86,0.0,10.9,Requiere Riego
+363,26.5,45.9,55.7,6.06,3.5,0.0,Saludable / Óptimo
+364,28.5,55.3,27.4,7.52,1.5,9.5,Requiere Riego
+365,37.7,48.8,58.1,6.41,0.0,0.0,Alerta Ambiental (pH/Temp)
+366,24.9,53.1,35.7,7.94,14.3,0.9,Alerta Ambiental (pH/Temp)
+367,38.1,76.7,49.4,6.9,2.3,0.0,Alerta Ambiental (pH/Temp)
+368,36.8,49.3,17.3,5.38,0.0,26.9,Estrés Hídrico y Térmico
+369,20.5,66.8,46.9,7.03,2.0,0.0,Saludable / Óptimo
+370,17.6,60.9,37.3,5.98,4.2,0.0,Saludable / Óptimo
+371,18.3,73.1,44.9,7.06,0.0,0.0,Saludable / Óptimo
+372,16.4,90.9,21.4,5.21,0.1,13.4,Requiere Riego
+373,18.2,77.6,53.3,5.52,6.7,0.0,Saludable / Óptimo
+374,31.7,44.0,60.3,7.57,1.6,0.0,Alerta Ambiental (pH/Temp)
+375,17.6,32.0,24.1,5.68,2.5,11.6,Requiere Riego
+376,23.3,47.0,17.4,7.51,1.3,16.0,Requiere Riego
+377,35.4,68.7,13.3,5.84,0.0,29.0,Estrés Hídrico y Térmico
+378,16.5,33.3,48.0,6.93,0.0,0.0,Saludable / Óptimo
+379,34.7,62.3,46.0,7.08,1.4,0.0,Alerta Ambiental (pH/Temp)
+380,22.5,68.8,42.6,6.54,0.0,0.0,Saludable / Óptimo
+381,18.7,51.7,25.0,5.92,0.0,11.0,Requiere Riego
+382,32.0,80.1,33.9,5.64,7.8,0.0,Saludable / Óptimo
+383,30.5,36.9,45.3,5.1,18.4,0.0,Alerta Ambiental (pH/Temp)
+384,36.2,34.9,39.8,5.91,6.4,0.0,Alerta Ambiental (pH/Temp)
+385,32.9,77.3,67.3,6.96,8.1,0.0,Saludable / Óptimo
+386,,62.2,19.6,7.81,0.0,23.6,Estrés Hídrico y Térmico
+387,22.5,74.7,50.9,7.61,14.7,0.0,Alerta Ambiental (pH/Temp)
+388,20.1,58.3,34.6,7.3,0.0,1.2,Saludable / Óptimo
+389,33.3,46.0,36.0,7.37,13.6,0.0,Saludable / Óptimo
+390,34.6,83.2,52.2,6.99,24.8,0.0,Alerta Ambiental (pH/Temp)
+391,38.8,82.0,50.8,5.78,4.7,0.0,Alerta Ambiental (pH/Temp)
+392,25.5,75.2,67.5,7.72,18.4,0.0,Alerta Ambiental (pH/Temp)
+393,24.6,47.7,19.2,7.01,2.7,14.8,Requiere Riego
+394,33.9,68.4,17.8,6.68,0.0,24.5,Estrés Hídrico y Térmico
+395,23.8,53.5,52.6,5.33,1.4,0.0,Alerta Ambiental (pH/Temp)
+396,37.4,36.0,44.4,6.34,3.0,0.0,Alerta Ambiental (pH/Temp)
+397,35.7,89.6,27.4,6.38,0.0,18.6,Estrés Hídrico y Térmico
+398,25.9,38.9,16.4,7.59,3.4,16.6,Requiere Riego
+399,33.3,91.8,16.8,6.64,18.4,0.0,Saludable / Óptimo
+400,33.4,59.0,62.1,6.14,0.0,0.0,Saludable / Óptimo
+401,18.4,42.0,22.7,7.93,6.4,6.1,Alerta Ambiental (pH/Temp)
+402,36.8,65.2,30.1,5.33,10.4,3.2,Alerta Ambiental (pH/Temp)
+403,27.6,86.7,24.7,6.27,12.9,0.0,Saludable / Óptimo
+404,35.0,77.6,31.9,5.13,14.6,2.4,Alerta Ambiental (pH/Temp)
+405,23.4,82.4,15.9,7.22,2.2,17.0,Requiere Riego
+406,36.6,72.8,41.1,7.75,17.4,0.0,Alerta Ambiental (pH/Temp)
+407,25.0,75.0,15.8,5.84,5.6,0.0,Saludable / Óptimo
+408,16.2,85.2,56.8,7.58,0.0,0.0,Alerta Ambiental (pH/Temp)
+409,36.8,46.2,25.1,5.88,1.7,21.1,Estrés Hídrico y Térmico
+410,18.1,61.8,42.2,7.73,4.8,0.0,Alerta Ambiental (pH/Temp)
+411,23.3,44.4,61.3,7.26,0.0,0.0,Saludable / Óptimo
+412,37.9,94.2,48.4,7.41,3.6,0.0,Alerta Ambiental (pH/Temp)
+413,37.9,91.4,41.8,5.05,4.0,0.0,Alerta Ambiental (pH/Temp)
+414,29.2,32.6,30.2,7.89,0.0,3.1,Alerta Ambiental (pH/Temp)
+415,,75.9,30.6,7.18,2.7,2.6,Saludable / Óptimo
+416,26.3,90.1,49.5,5.91,5.9,0.0,Saludable / Óptimo
+417,22.7,41.7,67.7,7.49,2.0,0.0,Saludable / Óptimo
+418,23.6,66.9,49.1,5.84,0.0,0.0,Saludable / Óptimo
+419,31.5,89.5,43.2,7.62,0.0,0.0,Alerta Ambiental (pH/Temp)
+420,33.3,32.2,52.9,5.34,0.7,0.0,Alerta Ambiental (pH/Temp)
+421,34.2,75.3,38.1,7.11,11.5,0.0,Saludable / Óptimo
+422,34.2,49.3,15.4,6.62,0.0,26.5,Estrés Hídrico y Térmico
+423,18.1,90.1,43.5,5.29,3.5,0.0,Alerta Ambiental (pH/Temp)
+424,27.4,93.1,65.6,5.73,0.0,0.0,Saludable / Óptimo
+425,17.3,91.4,21.8,5.04,0.4,13.1,Requiere Riego
+426,28.6,60.8,50.6,6.41,7.9,0.0,Saludable / Óptimo
+427,26.2,86.0,23.3,5.9,5.0,0.0,Saludable / Óptimo
+428,36.4,84.9,42.0,6.8,0.0,0.0,Alerta Ambiental (pH/Temp)
+429,24.1,50.7,17.4,5.89,1.3,16.0,Requiere Riego
+430,18.7,83.9,37.2,5.9,0.0,0.0,Saludable / Óptimo
+431,19.3,32.4,54.3,7.23,1.8,0.0,Saludable / Óptimo
+432,33.5,68.8,31.5,5.14,3.9,2.6,Alerta Ambiental (pH/Temp)
+433,30.2,45.0,49.2,7.71,0.0,0.0,Alerta Ambiental (pH/Temp)
+434,18.3,37.8,56.5,7.56,0.2,0.0,Alerta Ambiental (pH/Temp)
+435,17.9,35.0,63.9,7.0,1.0,0.0,Saludable / Óptimo
+436,32.1,75.3,25.1,6.78,11.1,0.0,Saludable / Óptimo
+437,17.7,52.1,34.4,7.68,23.5,1.4,Alerta Ambiental (pH/Temp)
+438,,77.1,20.5,5.56,0.0,23.2,Estrés Hídrico y Térmico
+439,32.2,34.2,67.6,5.24,5.7,0.0,Alerta Ambiental (pH/Temp)
+440,17.9,50.5,63.9,5.72,0.8,0.0,Saludable / Óptimo
+441,,65.1,42.2,7.38,1.0,0.0,Saludable / Óptimo
+442,38.7,81.4,59.2,5.1,5.5,0.0,Alerta Ambiental (pH/Temp)
+443,24.6,50.7,41.2,6.75,11.0,0.0,Saludable / Óptimo
+444,24.5,70.7,46.9,7.99,13.6,0.0,Alerta Ambiental (pH/Temp)
+445,34.7,87.6,17.0,7.57,2.8,25.7,Estrés Hídrico y Térmico
+446,37.8,70.0,54.3,6.56,0.7,0.0,Alerta Ambiental (pH/Temp)
+447,38.7,45.1,19.2,5.19,6.2,7.5,Alerta Ambiental (pH/Temp)
+448,33.3,31.6,58.3,7.49,0.0,0.0,Saludable / Óptimo
+449,24.7,86.6,55.8,6.8,2.7,0.0,Saludable / Óptimo
+450,17.9,31.4,51.7,5.34,0.7,0.0,Alerta Ambiental (pH/Temp)
+451,33.9,86.9,14.0,5.28,3.8,27.4,Estrés Hídrico y Térmico
+452,28.8,64.4,29.0,7.73,0.0,3.6,Alerta Ambiental (pH/Temp)
+453,25.8,91.0,26.7,7.01,0.0,9.9,Requiere Riego
+454,36.8,81.9,32.2,7.49,11.0,2.3,Alerta Ambiental (pH/Temp)
+455,18.6,94.9,16.9,7.64,0.0,16.3,Requiere Riego
+456,27.3,52.8,64.5,6.72,2.0,0.0,Saludable / Óptimo
+457,16.3,79.9,43.0,6.55,0.0,0.0,Saludable / Óptimo
+458,26.8,56.1,29.1,6.29,0.0,3.1,Saludable / Óptimo
+459,17.3,61.2,34.2,5.95,0.0,1.3,Saludable / Óptimo
+460,18.7,70.8,37.0,6.3,0.0,0.0,Saludable / Óptimo
+461,18.7,86.8,45.6,7.32,8.6,0.0,Saludable / Óptimo
+462,30.9,94.0,40.9,6.81,0.2,0.0,Saludable / Óptimo
+463,33.2,79.9,63.5,7.68,13.5,0.0,Alerta Ambiental (pH/Temp)
+464,29.4,57.2,39.8,6.33,2.9,0.0,Saludable / Óptimo
+465,38.1,57.4,67.6,6.82,1.4,0.0,Alerta Ambiental (pH/Temp)
+466,24.6,77.9,59.7,6.89,2.8,0.0,Saludable / Óptimo
+467,22.6,45.5,23.7,6.78,2.1,11.9,Requiere Riego
+468,36.0,37.2,64.1,7.11,5.6,0.0,Alerta Ambiental (pH/Temp)
+469,21.1,53.1,18.5,5.71,0.2,15.3,Requiere Riego
+470,38.2,48.7,57.8,6.54,0.7,0.0,Alerta Ambiental (pH/Temp)
+471,16.3,49.3,33.3,5.31,9.7,1.9,Alerta Ambiental (pH/Temp)
+472,38.3,45.2,61.2,6.15,13.1,0.0,Alerta Ambiental (pH/Temp)
+473,17.0,32.7,60.6,6.46,9.7,0.0,Saludable / Óptimo
+474,36.5,31.2,57.1,6.96,1.2,0.0,Alerta Ambiental (pH/Temp)
+475,28.1,94.2,56.2,7.85,6.1,0.0,Alerta Ambiental (pH/Temp)
+476,38.8,57.8,29.1,6.8,1.7,3.6,Alerta Ambiental (pH/Temp)
+477,17.7,55.0,16.5,7.23,1.9,16.6,Requiere Riego
+478,28.7,74.2,34.6,6.52,0.0,1.2,Saludable / Óptimo
+479,38.3,44.2,21.7,6.9,3.0,24.7,Estrés Hídrico y Térmico
+480,28.0,91.7,50.9,5.21,0.0,0.0,Alerta Ambiental (pH/Temp)
+481,30.5,81.1,31.4,5.76,0.5,2.3,Saludable / Óptimo
+482,32.0,35.8,66.6,6.09,8.2,0.0,Saludable / Óptimo
+483,26.5,57.1,47.9,6.42,0.0,0.0,Saludable / Óptimo
+484,30.4,87.1,58.1,5.14,0.0,0.0,Alerta Ambiental (pH/Temp)
+485,29.4,91.4,19.4,5.42,0.0,14.7,Requiere Riego
+486,36.7,60.4,60.3,5.83,12.6,0.0,Alerta Ambiental (pH/Temp)
+487,17.0,69.9,63.7,7.91,2.0,0.0,Alerta Ambiental (pH/Temp)
+488,22.5,40.9,39.3,5.99,1.1,0.0,Saludable / Óptimo
+489,37.9,94.4,46.0,6.45,6.8,0.0,Alerta Ambiental (pH/Temp)
+490,36.5,45.1,54.8,5.59,7.5,0.0,Alerta Ambiental (pH/Temp)
+491,26.5,91.3,21.8,6.83,0.5,13.1,Requiere Riego
+492,30.3,72.2,40.1,5.84,4.4,0.0,Saludable / Óptimo
+493,22.4,69.5,34.3,5.62,5.9,0.0,Saludable / Óptimo
+494,20.3,63.3,20.2,6.55,3.8,14.2,Requiere Riego
+495,26.7,45.0,32.6,5.02,0.0,2.2,Alerta Ambiental (pH/Temp)
+496,24.1,41.5,15.8,5.02,8.9,8.9,Alerta Ambiental (pH/Temp)
+497,29.4,44.3,13.4,5.66,2.4,18.6,Requiere Riego
+498,17.8,42.1,19.6,5.11,0.2,14.6,Requiere Riego
+499,38.4,80.7,65.9,5.32,1.3,0.0,Alerta Ambiental (pH/Temp)
+500,38.7,52.8,42.8,6.02,0.0,0.0,Alerta Ambiental (pH/Temp)
+501,32.1,33.8,66.1,7.41,0.0,0.0,Saludable / Óptimo
+502,28.3,93.0,36.2,6.72,5.8,0.0,Saludable / Óptimo
+503,23.1,87.4,29.5,6.54,0.0,3.0,Saludable / Óptimo
+504,34.7,90.3,40.3,5.88,1.2,0.0,Alerta Ambiental (pH/Temp)
+505,31.7,94.7,36.6,7.8,2.2,0.6,Alerta Ambiental (pH/Temp)
+506,19.7,41.3,17.9,6.19,0.0,15.7,Requiere Riego
+507,37.0,55.8,47.9,5.26,16.6,0.0,Alerta Ambiental (pH/Temp)
+508,34.9,79.3,24.1,6.85,0.0,20.5,Estrés Hídrico y Térmico
+509,37.8,75.2,46.7,5.34,0.3,0.0,Alerta Ambiental (pH/Temp)
+510,32.7,40.0,48.4,6.04,0.3,0.0,Saludable / Óptimo
+511,30.1,83.0,20.5,6.52,0.0,14.0,Requiere Riego
+512,25.6,44.6,15.4,7.62,0.0,17.3,Requiere Riego
+513,37.5,44.5,55.7,6.48,5.0,0.0,Alerta Ambiental (pH/Temp)
+514,35.9,64.9,37.7,7.11,15.5,0.1,Alerta Ambiental (pH/Temp)
+515,17.0,68.5,15.3,7.98,0.0,17.4,Requiere Riego
+516,16.6,67.7,67.7,5.39,3.9,0.0,Alerta Ambiental (pH/Temp)
+517,24.7,35.9,15.2,5.82,5.3,0.0,Saludable / Óptimo
+518,34.6,87.0,50.9,6.18,7.9,0.0,Alerta Ambiental (pH/Temp)
+519,38.7,47.3,67.1,6.27,1.2,0.0,Alerta Ambiental (pH/Temp)
+520,19.5,38.4,25.4,6.23,0.3,10.8,Requiere Riego
+521,29.7,87.8,20.0,7.72,0.5,14.3,Requiere Riego
+522,24.8,92.1,18.8,,4.7,6.7,Saludable / Óptimo
+523,38.3,86.0,29.0,6.82,7.0,3.6,Alerta Ambiental (pH/Temp)
+524,35.4,82.6,17.7,5.93,0.0,25.7,Estrés Hídrico y Térmico
+525,35.3,72.6,50.8,7.47,0.8,0.0,Alerta Ambiental (pH/Temp)
+526,26.8,65.8,15.5,7.87,10.1,9.0,Alerta Ambiental (pH/Temp)
+527,25.5,35.7,40.5,7.46,6.7,0.0,Saludable / Óptimo
+528,22.3,56.5,67.8,,19.5,0.0,Alerta Ambiental (pH/Temp)
+529,17.3,54.2,57.6,6.91,5.5,0.0,Saludable / Óptimo
+530,35.9,46.9,46.5,5.15,1.0,0.0,Alerta Ambiental (pH/Temp)
+531,34.7,77.0,29.2,5.77,3.0,3.5,Alerta Ambiental (pH/Temp)
+532,39.0,62.2,46.9,5.18,3.9,0.0,Alerta Ambiental (pH/Temp)
+533,38.9,35.3,41.5,6.81,0.0,0.0,Alerta Ambiental (pH/Temp)
+534,28.8,44.3,35.9,7.06,2.4,0.7,Saludable / Óptimo
+535,33.7,74.4,19.3,5.34,4.7,7.5,Alerta Ambiental (pH/Temp)
+536,37.7,34.9,61.6,6.15,0.0,0.0,Alerta Ambiental (pH/Temp)
+537,35.5,85.3,37.2,6.37,6.1,0.3,Alerta Ambiental (pH/Temp)
+538,21.7,62.2,22.9,6.11,2.9,12.4,Requiere Riego
+539,26.4,61.2,32.6,5.36,13.7,2.2,Alerta Ambiental (pH/Temp)
+540,19.0,68.5,35.2,6.26,0.0,1.0,Saludable / Óptimo
+541,37.9,83.6,58.3,7.25,0.0,0.0,Saludable / Óptimo
+542,29.9,52.6,53.1,5.21,3.1,0.0,Alerta Ambiental (pH/Temp)
+543,21.3,74.1,55.1,5.24,0.3,0.0,Alerta Ambiental (pH/Temp)
+544,31.4,66.8,12.6,6.06,4.8,8.9,Saludable / Óptimo
+545,30.2,47.4,35.3,7.83,5.6,1.1,Alerta Ambiental (pH/Temp)
+546,24.2,87.1,39.0,7.01,0.0,0.0,Saludable / Óptimo
+547,18.6,81.8,13.1,7.04,2.1,18.8,Requiere Riego
+548,31.4,72.8,26.5,6.09,2.1,10.1,Saludable / Óptimo
+549,28.0,85.3,54.6,6.78,0.8,0.0,Saludable / Óptimo
+550,33.8,86.4,19.7,5.03,12.0,7.3,Alerta Ambiental (pH/Temp)
+551,28.0,76.0,42.0,6.91,7.3,0.0,Saludable / Óptimo
+552,35.6,84.4,24.1,7.74,4.5,5.6,Alerta Ambiental (pH/Temp)
+553,28.7,75.3,12.7,6.84,4.8,8.9,Saludable / Óptimo
+554,28.9,74.2,25.5,7.62,1.6,10.7,Requiere Riego
+555,36.2,70.2,66.6,7.17,11.2,0.0,Alerta Ambiental (pH/Temp)
+556,25.3,78.9,56.9,5.36,4.4,0.0,Alerta Ambiental (pH/Temp)
+557,19.1,40.3,65.7,7.71,5.0,0.0,Alerta Ambiental (pH/Temp)
+558,16.7,87.3,39.3,5.2,8.4,0.0,Alerta Ambiental (pH/Temp)
+559,33.4,86.7,18.1,6.6,0.1,24.0,Estrés Hídrico y Térmico
+560,30.3,31.9,42.7,5.43,6.7,0.0,Alerta Ambiental (pH/Temp)
+561,32.2,83.7,37.4,5.04,0.0,0.2,Alerta Ambiental (pH/Temp)
+562,20.9,38.4,59.3,6.27,0.6,0.0,Saludable / Óptimo
+563,19.1,51.8,17.5,5.89,0.5,15.9,Requiere Riego
+564,16.3,78.3,39.3,6.46,17.7,0.0,Saludable / Óptimo
+565,24.1,40.4,20.4,6.73,8.2,0.0,Saludable / Óptimo
+566,29.6,83.2,30.2,5.13,4.5,3.1,Alerta Ambiental (pH/Temp)
+567,25.0,84.1,53.3,5.37,5.0,0.0,Alerta Ambiental (pH/Temp)
+568,26.1,63.0,38.7,6.68,2.6,0.0,Saludable / Óptimo
+569,36.8,30.4,33.0,6.03,13.2,2.0,Alerta Ambiental (pH/Temp)
+570,24.0,48.7,34.1,7.19,1.9,1.4,Saludable / Óptimo
+571,27.8,70.1,37.7,6.96,0.9,0.0,Saludable / Óptimo
+572,34.0,93.8,56.0,7.54,0.0,0.0,Alerta Ambiental (pH/Temp)
+573,25.1,71.1,62.0,7.08,6.2,0.0,Saludable / Óptimo
+574,30.3,46.9,65.5,6.29,5.1,0.0,Saludable / Óptimo
+575,35.8,71.2,56.1,,0.9,0.0,Alerta Ambiental (pH/Temp)
+576,37.8,65.1,29.7,5.83,0.0,3.3,Alerta Ambiental (pH/Temp)
+577,19.4,80.7,50.5,5.92,7.6,0.0,Saludable / Óptimo
+578,37.3,37.0,36.5,7.37,0.0,0.6,Alerta Ambiental (pH/Temp)
+579,27.3,79.5,26.3,6.34,4.6,4.1,Saludable / Óptimo
+580,21.9,65.2,59.1,7.4,16.1,0.0,Saludable / Óptimo
+581,26.6,92.6,14.2,7.47,1.4,18.1,Requiere Riego
+582,38.5,52.2,62.5,7.57,0.0,0.0,Alerta Ambiental (pH/Temp)
+583,27.3,71.1,37.8,7.75,4.6,0.1,Alerta Ambiental (pH/Temp)
+584,23.6,90.6,47.7,6.29,7.0,0.0,Saludable / Óptimo
+585,30.6,36.7,48.9,5.96,2.5,0.0,Saludable / Óptimo
+586,21.5,90.9,62.1,6.75,15.6,0.0,Saludable / Óptimo
+587,17.7,74.7,47.7,6.11,0.0,0.0,Saludable / Óptimo
+588,19.0,34.4,46.4,6.8,2.0,0.0,Saludable / Óptimo
+589,18.9,49.6,15.7,7.12,4.8,7.8,Saludable / Óptimo
+590,19.5,76.0,41.0,7.07,8.4,0.0,Saludable / Óptimo
+591,19.2,34.4,20.4,6.12,0.0,14.0,Requiere Riego
+592,30.7,67.8,53.3,5.5,6.5,0.0,Saludable / Óptimo
+593,20.2,52.5,40.7,6.29,2.5,0.0,Saludable / Óptimo
+594,24.0,70.4,50.1,5.43,1.0,0.0,Alerta Ambiental (pH/Temp)
+595,36.6,33.0,14.3,7.67,0.0,29.0,Estrés Hídrico y Térmico
+596,26.9,86.6,16.7,6.04,8.5,0.0,Saludable / Óptimo
+597,31.4,93.3,52.1,5.46,0.0,0.0,Alerta Ambiental (pH/Temp)
+598,20.0,93.0,16.0,5.08,0.4,16.9,Requiere Riego
+599,20.4,78.7,16.0,6.94,0.2,16.9,Requiere Riego
+600,16.9,38.5,12.7,6.91,8.8,0.0,Saludable / Óptimo
